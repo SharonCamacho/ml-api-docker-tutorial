@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clasificador de Imágenes CIFAR-10</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 Clasificador de Imágenes</h1>
+        <p class="subtitle">Sube una imagen de un avión, automóvil o pájaro</p>
+
+        <div class="upload-area" id="uploadArea">
+            <div class="upload-icon">📁</div>
+            <div class="upload-text">Haz clic o arrastra una imagen aquí</div>
+            <div class="file-info">Formatos soportados: JPG, PNG, JPEG</div>
+            <input type="file" id="fileInput" accept="image/*">
+        </div>
+
+        <div class="preview-container" id="previewContainer">
+            <img id="imagePreview" class="image-preview" alt="Vista previa">
+            <button class="btn" id="predictBtn">Clasificar Imagen</button>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <div>Clasificando imagen...</div>
+        </div>
+
+        <div class="error" id="error"></div>
+
+        <div class="result-container" id="resultContainer">
+            <div class="result-title">Resultado de la Predicción</div>
+            <div class="prediction" id="prediction"></div>
+            <div class="confidence" id="confidence"></div>
+
+            <div class="probabilities" id="probabilities"></div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

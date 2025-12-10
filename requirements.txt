@@ -1,0 +1,10 @@
+# Dependencias comunes
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+Pillow==10.1.0
+numpy==1.26.2
+
+# TensorFlow - Para Windows/Linux (la mayoría de estudiantes)
+# Si tienes Mac con Apple Silicon (M1/M2/M3), ver instrucciones en README
+tensorflow==2.15.0
